@@ -1,0 +1,23 @@
+{
+  "Applications": {
+    "/home/lunarobserver/.local/share/applications/9 Kings Demo.desktop": 1,
+    "/home/lunarobserver/.local/share/applications/Hollow Knight Silksong.desktop": 2,
+    "/home/lunarobserver/.local/share/applications/Sir, We Have an Orc Problem.desktop": 2,
+    "/home/lunarobserver/.local/share/applications/throne-url-handler.desktop": 2,
+    "/usr/share/applications/Alacritty.desktop": 7,
+    "/usr/share/applications/AmneziaVPN.desktop": 33,
+    "/usr/share/applications/Happ.desktop": 1,
+    "/usr/share/applications/chromium-browser.desktop": 2,
+    "/usr/share/applications/dev.noctalia.luciole.desktop": 4,
+    "/usr/share/applications/libreoffice-writer.desktop": 1,
+    "/usr/share/applications/org.fedoraproject.MediaWriter.desktop": 4,
+    "/usr/share/applications/org.freedesktop.GnomeAbrt.desktop": 1,
+    "/usr/share/applications/org.kde.dolphin.desktop": 21,
+    "/usr/share/applications/org.kde.elisa.desktop": 1,
+    "/usr/share/applications/org.mozilla.firefox.desktop": 82,
+    "/usr/share/applications/steam.desktop": 32,
+    "/var/lib/flatpak/exports/share/applications/com.discordapp.Discord.desktop": 46,
+    "/var/lib/flatpak/exports/share/applications/md.obsidian.Obsidian.desktop": 16,
+    "/var/lib/flatpak/exports/share/applications/xyz.z3ntu.razergenie.desktop": 1
+  }
+}

@@ -1,0 +1,175 @@
+config_version = 16
+
+[bar.default]
+end = [ "media", "tray", "notifications", "clipboard", "volume", "control-center", "session" ]
+margin_ends = 0
+padding = 20
+scale = 1.1500000096857548
+thickness = 30
+
+[control_center]
+hidden_tabs = [ "monitor", "power" ]
+
+    [control_center.calendar]
+    show_events_card = false
+
+    [control_center.media]
+    show_visualizer = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@WL-1", "lockscreen-login-box@DP-1", "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1113.0
+    cy = 1093.7611083984375
+    output = "DP-1"
+    placement_height = 1252.0
+    placement_width = 2226.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 786.0777587890625
+    output = "WL-1"
+    placement_height = 1052.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = []
+
+[shell]
+clipboard_history_max_entries = 50
+
+    [shell.panel]
+    control_center_position = "center"
+
+    [shell.screen_corners]
+    size = 1
+
+[theme]
+builtin = "Catppuccin"
+community_palette = "Kitten"
+mode = "dark"
+source = "builtin"
+wallpaper_scheme = "muted"
+
+    [theme.templates]
+    enable_builtin_templates = false
+
+[wallpaper.default]
+path = "/home/lunarobserver/Pictures/Barotrauma_Wallpaper_08.png"
+
+[wallpaper.last]
+path = "/home/lunarobserver/Pictures/Barotrauma_Wallpaper_08.png"
+
+[wallpaper.monitors.DP-1]
+path = "/home/lunarobserver/Pictures/Barotrauma_Wallpaper_08.png"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/lunarobserver/Pictures/Barotrauma_Wallpaper_08.png"
+
+[widget.clock]
+timezone = "Europe/Moscow"
+tooltip_format = "%A, %d/%m/%Y"
+
+[widget.control-center]
+scale = 1.25

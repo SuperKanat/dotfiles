@@ -1,0 +1,23 @@
+{
+  "Applications": [
+    "/usr/share/applications/org.kde.dolphin.desktop",
+    "/usr/share/applications/org.kde.elisa.desktop",
+    "/usr/share/applications/steam.desktop",
+    "/usr/share/applications/org.fedoraproject.MediaWriter.desktop",
+    "/usr/share/applications/org.mozilla.firefox.desktop",
+    "/usr/share/applications/AmneziaVPN.desktop",
+    "/var/lib/flatpak/exports/share/applications/com.discordapp.Discord.desktop",
+    "/var/lib/flatpak/exports/share/applications/md.obsidian.Obsidian.desktop",
+    "/usr/share/applications/chromium-browser.desktop",
+    "/home/lunarobserver/.local/share/applications/Sir, We Have an Orc Problem.desktop",
+    "/home/lunarobserver/.local/share/applications/throne-url-handler.desktop",
+    "/usr/share/applications/Happ.desktop",
+    "/usr/share/applications/dev.noctalia.luciole.desktop",
+    "/usr/share/applications/libreoffice-writer.desktop",
+    "/home/lunarobserver/.local/share/applications/Hollow Knight Silksong.desktop",
+    "/home/lunarobserver/.local/share/applications/9 Kings Demo.desktop",
+    "/var/lib/flatpak/exports/share/applications/xyz.z3ntu.razergenie.desktop",
+    "/usr/share/applications/org.freedesktop.GnomeAbrt.desktop",
+    "/usr/share/applications/Alacritty.desktop"
+  ]
+}
